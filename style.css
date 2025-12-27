@@ -1,0 +1,58 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 38px;
+    margin: 20px 0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+
+#periodic-table-container {
+    display: grid;
+    grid-template-columns: repeat(18, 60px);
+    grid-template-rows: repeat(9, 70px);
+    gap: 5px;
+    padding: 20px;
+}
+
+
+.element-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.2s ease-in-out; 
+    cursor: pointer;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+.element-card:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    z-index: 10;
+}
+
+.number { font-size: 10px; font-weight: bold; }
+.symbol { font-size: 18px; font-weight: bold; }
+.name { font-size: 8px; text-transform: uppercase; }
+
+
+.category1 { background-color: #5eeb83; } 
+.category2 { background-color: #f72302; } 
+.category3 { background-color: #f0af18; } 
+.category4 { background-color: #e85a85; } 
+.category5 { background-color: #f7f754; } 
+.category6 { background-color: #daacfa; } 
+.category7 { background-color: #2fdfef; } 
+.category8 { background-color: #9ba3a3; } 
+.category9 { background-color: #1084de; } 
+.category10 { background-color: #02a14c; }
